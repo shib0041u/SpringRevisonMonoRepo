@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: A1_MapStruct
