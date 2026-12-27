@@ -5,8 +5,8 @@ import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 import org.mapstruct.factory.Mappers;
 
+import com.job.A1_MapStruct.dto.CarDTO;
 import com.job.A1_MapStruct.entity.Car;
-import com.job.A1_MapStruct.entity.CarDTO;
 
 @Mapper(componentModel = "spring")
 public interface CarMapper {

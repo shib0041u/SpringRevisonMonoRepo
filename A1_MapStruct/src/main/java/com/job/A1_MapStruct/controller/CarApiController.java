@@ -2,8 +2,8 @@ package com.job.A1_MapStruct.controller;
 
 import org.springframework.stereotype.Component;
 
+import com.job.A1_MapStruct.dto.CarDTO;
 import com.job.A1_MapStruct.entity.Car;
-import com.job.A1_MapStruct.entity.CarDTO;
 import com.job.A1_MapStruct.entity.CarType;
 import com.job.A1_MapStruct.mapper.CarMapper;
 

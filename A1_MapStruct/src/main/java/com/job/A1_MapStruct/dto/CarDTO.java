@@ -1,4 +1,4 @@
-package com.job.A1_MapStruct.entity;
+package com.job.A1_MapStruct.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
